@@ -122,6 +122,7 @@ The list is separated into Free and Paid and broken into subsections based on lo
 - [The Odds API](https://the-odds-api.com/) - Live and upcoming odds from multiple bookmakers across many sports via REST. Free tier of 500 requests per month.
 
 ### Other
+- [BestRobotMower.co Robot Lawn Mower Specs & Daily Regional Prices](https://bestrobotmower.co/dataset) - Daily-updated CC BY 4.0 specs and store pricing/stock across 79 wire-free robot lawn mowers in 7 countries (US, AU, CA, UK, DE, NL, FR). Live JSON/CSV APIs and bulk GitHub snapshots: [robot-lawn-mower-2027-dataset](https://github.com/founden-bot/robot-lawn-mower-2027-dataset). No key required.
 - [US National Parks Live Status (Park Atlas)](https://theparkatlas.com/) - Live alerts, entrance fees, reservation requirements, webcams, and conditions for all 474 US National Park System units, aggregated nightly from official federal APIs. Bulk CSV snapshots: [park-atlas-data](https://github.com/kirkwood-justin/park-atlas-data). No key required.
 - [GitHub Events](https://github.com/fastai/ghapi) - Use the GitHub API to consume public events happening on GitHub.
 - [EventSim](https://github.com/viirya/eventsim) - Tool to simulate event data
