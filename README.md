@@ -140,6 +140,7 @@ The list is separated into Free and Paid and broken into subsections based on lo
 - [ParlayAPI](https://parlay-api.com/try) - JSON moneyline odds by bookmaker, with market update times. The keyless preview returns up to five events per request and allows 60 requests per hour per IP.
 
 ### Other
+- [BestEOR.co Global Employment & EOR Dataset](https://besteor.co/data) - Primary-source-cited Employer of Record (EOR) pricing, statutory employer contribution rates, leave, and notice terms across 139 countries and 63 providers, refreshed on a recurring schedule via no-key CSV/JSON REST (`https://besteor.co/api/dataset/eor-providers?format=csv`) and read-only remote MCP (`https://besteor.co/api/mcp`). CC BY 4.0, archived on Zenodo [[DOI]](https://doi.org/10.5281/zenodo.25198278) and [GitHub](https://github.com/founden-bot/besteor-global-employment-data).
 - [US National Parks Live Status (Park Atlas)](https://theparkatlas.com/) - Live alerts, entrance fees, reservation requirements, webcams, and conditions for all 474 US National Park System units, aggregated nightly from official federal APIs. Bulk CSV snapshots: [park-atlas-data](https://github.com/kirkwood-justin/park-atlas-data). No key required.
 - [GitHub Events](https://github.com/fastai/ghapi) - Use the GitHub API to consume public events happening on GitHub.
 - [EventSim](https://github.com/viirya/eventsim) - Tool to simulate event data
